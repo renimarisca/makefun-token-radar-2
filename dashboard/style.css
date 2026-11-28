@@ -1,0 +1,47 @@
+*{box-sizing:border-box}body{margin:0;background:#F7F2E7;color:#1C2733;font:14px/1.45 system-ui,-apple-system,'Segoe UI',sans-serif}
+header{padding:12px 20px 6px;border-bottom:3px solid #9A5B13;background:#FFFDF6}
+h1{font:700 20px Georgia,'Times New Roman',serif;letter-spacing:2px;margin:0}
+.sub{margin:4px 0 8px;color:#5B6B7A;font-size:12px}
+#kpis,#modelCards{display:flex;gap:8px;padding:10px 20px 2px;flex-wrap:wrap}
+.kpi{flex:1;min-width:150px;background:#FFFDF6;border:1px solid #D8CFC0;border-radius:6px;padding:8px 12px}
+.kpi b{display:block;font:700 20px ui-monospace,Menlo,Consolas,monospace;color:#1F6F6B}
+.kpi span{font-size:11px;color:#5B6B7A;text-transform:uppercase;letter-spacing:.5px}
+.model-line{margin:2px 20px 0;font-size:12px;color:#5B6B7A;font-style:italic}
+.tabs{margin:8px 20px 0;display:flex;gap:8px}
+.tabs button{border:1px solid #D8CFC0;background:#FFFDF6;padding:8px 16px;border-radius:6px 6px 0 0;cursor:pointer;font:600 13px system-ui,sans-serif;color:#1C2733}
+.tabs button.on{background:#9A5B13;color:#FFFDF6;border-color:#9A5B13}
+.filters{display:flex;gap:8px;flex-wrap:wrap;padding:10px 20px;align-items:center;background:#FFFDF6;border-top:1px solid #D8CFC0;border-bottom:1px solid #D8CFC0}
+.filters input,.filters select{padding:7px 9px;border:1px solid #D8CFC0;border-radius:6px;background:#FFFDF6;font-size:13px;color:#1C2733}
+.watch{font-size:13px;display:flex;gap:6px;align-items:center}
+.tiers{display:flex;gap:4px;margin-left:auto}
+.tiers button{border:1px solid #9A5B13;background:#FFFDF6;color:#9A5B13;padding:7px 12px;border-radius:6px;cursor:pointer;font-weight:600}
+.tiers button.on{background:#9A5B13;color:#FFFDF6}
+#count{margin:8px 20px 0;font-size:12px;color:#5B6B7A}
+.split{display:flex;padding:6px 20px 12px;align-items:flex-start}
+.left{width:60%;overflow:auto;max-height:640px;border:1px solid #D8CFC0;border-radius:6px;background:#FFFDF6}
+.right{width:40%;padding-left:16px;position:sticky;top:8px}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th{position:sticky;top:0;background:#EDE4D3;text-align:left;padding:8px;font-size:11px;text-transform:uppercase;letter-spacing:.4px}
+td{padding:7px 8px;border-top:1px solid #D8CFC0;vertical-align:top}
+tr{cursor:pointer}tr:hover td{background:#F7F2E7}tr.sel td{background:#EDE4D3}tr.listed td{background:#E9E6DE}
+.num{font-family:ui-monospace,Menlo,Consolas,monospace;text-align:right;white-space:nowrap}
+.slug{font-size:11px;color:#5B6B7A}.badge{display:inline-block;background:#EDE4D3;border-radius:4px;padding:1px 6px;font-size:11px}
+.pill{display:inline-block;background:#1F6F6B;color:#fff;border-radius:10px;padding:1px 7px;font-size:11px;margin:1px}
+.pill.l2{background:#9A5B13}.badge-listed{background:#6B7280;color:#fff}
+.pos{color:#1F6F6B;font-weight:700}.neg{color:#A33B2E;font-weight:700}
+.bar{height:6px;background:#D8CFC0;border-radius:3px;position:relative;margin-top:4px;min-width:90px}
+.bar i{position:absolute;top:0;bottom:0;background:#1F6F6B;border-radius:3px}
+.bar b{position:absolute;top:-2px;width:4px;height:10px;background:#9A5B13;border-radius:2px}
+.right h2{font:700 17px Georgia,serif;margin:0 0 4px}
+.card{background:#FFFDF6;border:1px solid #D8CFC0;border-radius:6px;padding:10px;margin-bottom:8px}
+.card h3{margin:0 0 6px;font:700 13px Georgia,serif}
+.kv{display:flex;justify-content:space-between;padding:2px 0;font-size:13px}
+.kv b{font-family:ui-monospace,Menlo,monospace}
+.steps{margin:6px 0 0;padding-left:18px;font-size:12px}.steps li{margin-bottom:5px}.steps li b{color:#9A5B13}
+.note{font-size:11px;color:#5B6B7A}
+.warn{background:#FBEFEA;border:1px solid #A33B2E;color:#A33B2E;border-radius:6px;padding:6px 10px;font-size:12px;margin-bottom:8px}
+.model-grid{display:flex;gap:12px;padding:6px 20px}.model-grid>div{flex:1;background:#FFFDF6;border:1px solid #D8CFC0;border-radius:6px;padding:8px}
+#viewModel .kv{padding:1px 0}#viewModel .bar{margin-top:2px}
+.abl{margin:0 20px 12px;width:calc(100% - 40px);background:#FFFDF6}.abl td,.abl th{border:1px solid #D8CFC0;padding:3px 8px}
+footer{border-top:1px solid #D8CFC0;padding:12px 20px;font-size:11px;color:#5B6B7A;background:#FFFDF6}
+svg{display:block;max-width:100%}

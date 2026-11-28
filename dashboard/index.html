@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Token Launch Radar — akun 2</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>TOKEN LAUNCH RADAR</h1>
+<p class="sub">Akun 2 · Snapshot DefiLlama beku 2026-11-14 · 758 protokol · FDV ≈ mcap tercatat</p>
+</header>
+<section id="kpis" aria-label="KPI"></section>
+<p class="model-line">Model: OLS linear logTVL-only atas log10(FDV/TVL), 128 protokol bertoken; interval split-conformal P15–P85. Protokol bertoken diranking terpisah di bawah sebagai pembanding.</p>
+<nav class="tabs"><button id="tabBoard" class="on">Board</button><button id="tabModel">Model &amp; Kalibrasi</button></nav>
+<div id="viewBoard">
+<div class="filters">
+<input id="q" type="search" placeholder="Cari slug / nama…" aria-label="Cari">
+<select id="fCat" aria-label="Kategori"><option value="">Semua kategori</option></select>
+<select id="fChain" aria-label="Rantai"><option value="">Semua rantai</option></select>
+<select id="fStatus" aria-label="Status token"><option value="all">Semua status</option><option value="pre">Pre-token</option><option value="listed">Token tercatat</option></select>
+<select id="fEv" aria-label="Min Net EV"><option value="0">Min Net EV $0</option><option value="100">$100</option><option value="1000">$1.000</option><option value="10000">$10.000</option></select>
+<select id="fSort" aria-label="Urutkan"><option value="raev">Risk-Adjusted EV</option><option value="fdv">Implied FDV</option><option value="netev">Net Farm EV</option><option value="tvl">TVL</option><option value="lps">Launch Score</option><option value="age">Umur</option></select>
+<label class="watch"><input id="fWatch" type="checkbox" checked> Watchlist saja</label>
+<span class="tiers" role="group" aria-label="Capital tier">
+<button data-tier="1000">$1k</button><button data-tier="10000" class="on">$10k</button><button data-tier="50000">$50k</button>
+</span>
+</div>
+<p id="count"></p>
+<main class="split">
+<div class="left"><table><thead><tr><th>#</th><th>Protokol</th><th>Kategori</th><th>Rantai</th><th>Implied FDV P50</th><th>Net Farm EV</th><th>Cap. Eff.</th><th>LPS</th></tr></thead><tbody id="rows"></tbody></table></div>
+<aside class="right" id="detail"></aside>
+</main>
+</div>
+<div id="viewModel" hidden>
+<div id="modelCards"></div>
+<div class="model-grid"><div><h2>log TVL vs log Implied FDV</h2><div id="scatter"></div><p class="note">Titik teal = pre-token, abu-abu = token tercatat. Garis putus-putus: FDV = TVL. Whisker tipis = band P15–P85.</p></div>
+<div><h2>Multiple median per kategori</h2><div id="mults"></div></div></div>
+<h2>Tabel ablasi (OOF, 5-fold)</h2><table class="abl"><thead><tr><th>Model</th><th>Spearman</th><th>MdAPE</th><th>Cakupan P15–P85</th></tr></thead><tbody id="ablBody"></tbody></table>
+</div>
+<footer>
+<p>Asumsi: FDV ≈ mcap tercatat · farm menangkap pro-rata ~2% TVL aktif · pool 5–10% FDV · bridge non-Ethereum estimasi · farm 60 hari. Bukan saran investasi.</p>
+</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
