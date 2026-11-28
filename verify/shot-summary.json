@@ -1,0 +1,68 @@
+{
+  "t0": {
+    "title": "Token Launch Radar — akun 2",
+    "radAR": true,
+    "rows": 40,
+    "count": "40 protokol ditampilkan dari 300 baris board.",
+    "detailH2": "Noble",
+    "kpis": 5,
+    "errors": ""
+  },
+  "model": {
+    "scatterSvg": 1,
+    "circles": 300,
+    "multRows": 10,
+    "ablRows": 5,
+    "modelCards": 4
+  },
+  "filter": {
+    "chosen": [
+      "Risk Curators",
+      "Ethereum",
+      "100",
+      4
+    ],
+    "state": {
+      "count": "4 protokol ditampilkan dari 300 baris board.",
+      "detailH2": "Armitage by Wintermute",
+      "steps": 7,
+      "firstRow": "Armitage by Wintermute"
+    }
+  },
+  "tier": {
+    "t10k": {
+      "rowNetEv": "$7239.37",
+      "rowCapEff": "129.59x",
+      "selSlug": "noble",
+      "detailNet": "$7239.37",
+      "tier": "$10k"
+    },
+    "t50k": {
+      "rowNetEv": "$36203.05",
+      "rowCapEff": "132.55x",
+      "selSlug": "noble",
+      "detailNet": "$36203.05",
+      "tier": "$50k"
+    },
+    "t1k": {
+      "rowNetEv": "$722.54",
+      "rowCapEff": "103.49x",
+      "selSlug": "noble",
+      "detailNet": "$722.54",
+      "tier": "$1k"
+    },
+    "t10k2": {
+      "rowNetEv": "$7239.37",
+      "rowCapEff": "129.59x",
+      "selSlug": "noble",
+      "detailNet": "$7239.37",
+      "tier": "$10k"
+    },
+    "changed": true
+  },
+  "sizes": {
+    "1-board.png": 215580,
+    "2-model.png": 150976,
+    "3-filtered.png": 165826
+  }
+}
